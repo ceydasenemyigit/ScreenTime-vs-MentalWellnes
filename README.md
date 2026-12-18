@@ -10,7 +10,7 @@ An end-to-end **Streamlit** machine learning web application built on the **Scre
 
 ## Live App URL
 
-- **Streamlit Community Cloud:** `[Add your deployed Streamlit Community Cloud URL here]`
+- **Streamlit Community Cloud:** `https://screentime-vs-mentalwellnes.streamlit.app/`
 
 ---
 
